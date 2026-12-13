@@ -1,0 +1,13 @@
+
+name: MotionCraftFire
+version: '0.1'
+main: com.motioncraft.FireRingPlugin
+api-version: '1.21'
+description: MotionCraft fire ring spell
+
+commands:
+  firering:
+    description: Launch a ring of fire charges
+    usage: /firering
+
+

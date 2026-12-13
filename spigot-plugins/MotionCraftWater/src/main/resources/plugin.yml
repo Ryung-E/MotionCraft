@@ -1,0 +1,16 @@
+
+name: MotionCraftWater
+version: '0.2'
+main: com.motioncraft.WaterWallPlugin
+api-version: '1.21'
+description: MotionCraft Minecraft magic controller
+
+commands:
+  waterwall:
+    description: Create a temporary water wall
+    usage: /waterwall
+
+  tntlaunch:
+    description: Launch one TNT projectile
+    usage: /tntlaunch
+
